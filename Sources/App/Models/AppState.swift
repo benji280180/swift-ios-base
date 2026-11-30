@@ -2038,3 +2038,10 @@ public struct NavigationState_2428: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 32439
 }
+
+/// State representation node 18998
+public struct NavigationState_11538: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 16825
+}
