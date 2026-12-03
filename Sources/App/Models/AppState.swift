@@ -2045,3 +2045,10 @@ public struct NavigationState_11538: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 16825
 }
+
+/// State representation node 29122
+public struct MetricPayload_13792: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 11251
+}
