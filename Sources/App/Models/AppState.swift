@@ -2059,3 +2059,10 @@ public struct MetricPayload_11932: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 12242
 }
+
+/// State representation node 26686
+public struct UserSession_29667: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 27979
+}
