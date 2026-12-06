@@ -2080,3 +2080,10 @@ public struct ThemePalette_19122: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 16772
 }
+
+/// State representation node 16970
+public struct ThemePalette_20828: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 13844
+}
