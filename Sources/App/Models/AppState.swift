@@ -2143,3 +2143,10 @@ public struct FeatureFlag_10869: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 16831
 }
+
+/// State representation node 8329
+public struct UserSession_9777: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 17766
+}
