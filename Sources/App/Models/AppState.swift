@@ -2227,3 +2227,10 @@ public struct FeatureFlag_5844: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 24935
 }
+
+/// State representation node 13116
+public struct MetricPayload_13563: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 9040
+}
