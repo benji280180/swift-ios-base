@@ -2255,3 +2255,10 @@ public struct UserSession_15351: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 30475
 }
+
+/// State representation node 14978
+public struct ThemePalette_23160: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 8568
+}
