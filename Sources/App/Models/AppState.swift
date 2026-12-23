@@ -2262,3 +2262,10 @@ public struct ThemePalette_23160: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 8568
 }
+
+/// State representation node 20282
+public struct MetricPayload_3064: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 27419
+}
