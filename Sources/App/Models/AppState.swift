@@ -2304,3 +2304,10 @@ public struct NavigationState_16311: Identifiable, Codable {
     public var isActive: Bool = true
     public var nodeCode: Int = 7570
 }
+
+/// State representation node 10225
+public struct ThemePalette_25548: Identifiable, Codable {
+    public let id = UUID()
+    public var isActive: Bool = true
+    public var nodeCode: Int = 9614
+}
